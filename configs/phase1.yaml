@@ -1,0 +1,41 @@
+# ============================================================
+# Prediction Depth Project — Phase 1 Configuration
+# ============================================================
+
+seed: 42
+
+# --- Data ---
+data:
+  dataset: "cifar10"
+  data_dir: "./data"
+  val_split: 5000            # carve 5k from 50k training images
+  batch_size: 128
+  num_workers: 4
+  pin_memory: true
+  # CIFAR-10 channel-wise mean and std
+  mean: [0.4914, 0.4822, 0.4465]
+  std:  [0.2470, 0.2435, 0.2616]
+
+# --- Model ---
+model:
+  arch: "resnet18_cifar"     # CIFAR-adapted ResNet-18
+  num_classes: 10
+
+# --- Training ---
+training:
+  epochs: 200
+  optimizer: "sgd"
+  lr: 0.1
+  momentum: 0.9
+  weight_decay: 0.0005
+  scheduler: "cosine"        # CosineAnnealingLR
+
+# --- Checkpointing ---
+checkpoint:
+  save_dir: "./checkpoints"
+  save_best: true
+
+# --- Logging ---
+logging:
+  log_dir: "./results"
+  print_freq: 50              # print every N batches

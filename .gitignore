@@ -1,0 +1,15 @@
+# Data folders
+data/
+
+# Checkpoints
+checkpoints/*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+
+# OS files
+Thumbs.db

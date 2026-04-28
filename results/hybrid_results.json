@@ -1,0 +1,326 @@
+{
+  "hybrid_m2_tau0.5": {
+    "params": {
+      "m": 2,
+      "tau_conf": 0.5
+    },
+    "clean": {
+      "selective_accuracy": 87.224280834198,
+      "coverage": 0.6754999756813049,
+      "avg_depth": 1.5607000589370728,
+      "avg_depth_predicted": 1.7772021293640137,
+      "abstention_rate": 0.3244999945163727,
+      "total_samples": 10000,
+      "predicted_count": 6755,
+      "abstained_count": 3245
+    },
+    "c10c_sev5": {
+      "selective_accuracy": 44.72686240547582,
+      "coverage": 0.684799998998642,
+      "avg_depth": 1.647963153688531,
+      "abstention_rate": 0.31519999943281474
+    },
+    "ood": {
+      "auroc": 51.99488322065151,
+      "id_abstention_rate": 0.3245,
+      "ood_abstention_rate": 0.3643976644130301
+    }
+  },
+  "hybrid_m2_tau0.7": {
+    "params": {
+      "m": 2,
+      "tau_conf": 0.7
+    },
+    "clean": {
+      "selective_accuracy": 94.60698962211609,
+      "coverage": 0.4580000042915344,
+      "avg_depth": 1.5607000589370728,
+      "avg_depth_predicted": 2.0513100624084473,
+      "abstention_rate": 0.5419999957084656,
+      "total_samples": 10000,
+      "predicted_count": 4580,
+      "abstained_count": 5420
+    },
+    "c10c_sev5": {
+      "selective_accuracy": 53.55149225184792,
+      "coverage": 0.4302263181460531,
+      "avg_depth": 1.647963153688531,
+      "abstention_rate": 0.5697736873438484
+    },
+    "ood": {
+      "auroc": 55.72882606023356,
+      "id_abstention_rate": 0.542,
+      "ood_abstention_rate": 0.6565765212046711
+    }
+  },
+  "hybrid_m2_tau0.8": {
+    "params": {
+      "m": 2,
+      "tau_conf": 0.8
+    },
+    "clean": {
+      "selective_accuracy": 97.17137813568115,
+      "coverage": 0.36059999465942383,
+      "avg_depth": 1.5607000589370728,
+      "avg_depth_predicted": 2.239600658416748,
+      "abstention_rate": 0.6394000053405762,
+      "total_samples": 10000,
+      "predicted_count": 3606,
+      "abstained_count": 6394
+    },
+    "c10c_sev5": {
+      "selective_accuracy": 57.92132568986792,
+      "coverage": 0.3211368447855899,
+      "avg_depth": 1.647963153688531,
+      "abstention_rate": 0.6788631614885832
+    },
+    "ood": {
+      "auroc": 55.483902888752304,
+      "id_abstention_rate": 0.6394,
+      "ood_abstention_rate": 0.7490780577750461
+    }
+  },
+  "hybrid_m2_tau0.9": {
+    "params": {
+      "m": 2,
+      "tau_conf": 0.9
+    },
+    "clean": {
+      "selective_accuracy": 98.37398529052734,
+      "coverage": 0.27059999108314514,
+      "avg_depth": 1.5607000589370728,
+      "avg_depth_predicted": 2.4652624130249023,
+      "abstention_rate": 0.7293999791145325,
+      "total_samples": 10000,
+      "predicted_count": 2706,
+      "abstained_count": 7294
+    },
+    "c10c_sev5": {
+      "selective_accuracy": 62.69311253961764,
+      "coverage": 0.20914210535978017,
+      "avg_depth": 1.647963153688531,
+      "abstention_rate": 0.7908578985615781
+    },
+    "ood": {
+      "auroc": 53.26955132145053,
+      "id_abstention_rate": 0.7294,
+      "ood_abstention_rate": 0.7947910264290104
+    }
+  },
+  "hybrid_m2_tau0.95": {
+    "params": {
+      "m": 2,
+      "tau_conf": 0.95
+    },
+    "clean": {
+      "selective_accuracy": 98.83177280426025,
+      "coverage": 0.21400000154972076,
+      "avg_depth": 1.5607000589370728,
+      "avg_depth_predicted": 2.6107475757598877,
+      "abstention_rate": 0.7860000133514404,
+      "total_samples": 10000,
+      "predicted_count": 2140,
+      "abstained_count": 7860
+    },
+    "c10c_sev5": {
+      "selective_accuracy": 66.28241186079227,
+      "coverage": 0.14383157832842125,
+      "avg_depth": 1.647963153688531,
+      "abstention_rate": 0.8561684206912392
+    },
+    "ood": {
+      "auroc": 51.70145974185618,
+      "id_abstention_rate": 0.786,
+      "ood_abstention_rate": 0.8200291948371236
+    }
+  },
+  "hybrid_m2_tau0.99": {
+    "params": {
+      "m": 2,
+      "tau_conf": 0.99
+    },
+    "clean": {
+      "selective_accuracy": 99.07605051994324,
+      "coverage": 0.14069999754428864,
+      "avg_depth": 1.5607000589370728,
+      "avg_depth_predicted": 2.8884150981903076,
+      "abstention_rate": 0.8593000173568726,
+      "total_samples": 10000,
+      "predicted_count": 1407,
+      "abstained_count": 8593
+    },
+    "c10c_sev5": {
+      "selective_accuracy": 70.8373154464521,
+      "coverage": 0.08553684169524595,
+      "avg_depth": 1.647963153688531,
+      "abstention_rate": 0.9144631655592668
+    },
+    "ood": {
+      "auroc": 50.36820528580209,
+      "id_abstention_rate": 0.8593,
+      "ood_abstention_rate": 0.8666641057160418
+    }
+  },
+  "hybrid_m3_tau0.5": {
+    "params": {
+      "m": 3,
+      "tau_conf": 0.5
+    },
+    "clean": {
+      "selective_accuracy": 94.09928321838379,
+      "coverage": 0.9609000086784363,
+      "avg_depth": 2.974100112915039,
+      "avg_depth_predicted": 3.0017690658569336,
+      "abstention_rate": 0.03909999877214432,
+      "total_samples": 10000,
+      "predicted_count": 9609,
+      "abstained_count": 391
+    },
+    "c10c_sev5": {
+      "selective_accuracy": 55.217905499433215,
+      "coverage": 0.8511526333658319,
+      "avg_depth": 3.0887579039523474,
+      "abstention_rate": 0.1488473682027114
+    },
+    "ood": {
+      "auroc": 59.34647510755992,
+      "id_abstention_rate": 0.0391,
+      "ood_abstention_rate": 0.22602950215119852
+    }
+  },
+  "hybrid_m3_tau0.7": {
+    "params": {
+      "m": 3,
+      "tau_conf": 0.7
+    },
+    "clean": {
+      "selective_accuracy": 96.48363590240479,
+      "coverage": 0.9014999866485596,
+      "avg_depth": 2.974100112915039,
+      "avg_depth_predicted": 3.0357182025909424,
+      "abstention_rate": 0.09849999845027924,
+      "total_samples": 10000,
+      "predicted_count": 9015,
+      "abstained_count": 985
+    },
+    "c10c_sev5": {
+      "selective_accuracy": 60.9379978556382,
+      "coverage": 0.6587473687372709,
+      "avg_depth": 3.0887579039523474,
+      "abstention_rate": 0.341252633615544
+    },
+    "ood": {
+      "auroc": 67.24002765826674,
+      "id_abstention_rate": 0.0985,
+      "ood_abstention_rate": 0.44330055316533495
+    }
+  },
+  "hybrid_m3_tau0.8": {
+    "params": {
+      "m": 3,
+      "tau_conf": 0.8
+    },
+    "clean": {
+      "selective_accuracy": 97.31778502464294,
+      "coverage": 0.8575000166893005,
+      "avg_depth": 2.974100112915039,
+      "avg_depth_predicted": 3.0670554637908936,
+      "abstention_rate": 0.14249999821186066,
+      "total_samples": 10000,
+      "predicted_count": 8575,
+      "abstained_count": 1425
+    },
+    "c10c_sev5": {
+      "selective_accuracy": 64.71209933883266,
+      "coverage": 0.5523421042843869,
+      "avg_depth": 3.0887579039523474,
+      "abstention_rate": 0.4476578988526997
+    },
+    "ood": {
+      "auroc": 70.13183773816841,
+      "id_abstention_rate": 0.1425,
+      "ood_abstention_rate": 0.5451367547633682
+    }
+  },
+  "hybrid_m3_tau0.9": {
+    "params": {
+      "m": 3,
+      "tau_conf": 0.9
+    },
+    "clean": {
+      "selective_accuracy": 98.05998802185059,
+      "coverage": 0.7835000157356262,
+      "avg_depth": 2.974100112915039,
+      "avg_depth_predicted": 3.1395022869110107,
+      "abstention_rate": 0.21649999916553497,
+      "total_samples": 10000,
+      "predicted_count": 7835,
+      "abstained_count": 2165
+    },
+    "c10c_sev5": {
+      "selective_accuracy": 70.26431984023044,
+      "coverage": 0.43329473388822454,
+      "avg_depth": 3.0887579039523474,
+      "abstention_rate": 0.5667052598376023
+    },
+    "ood": {
+      "auroc": 71.6388905961893,
+      "id_abstention_rate": 0.2165,
+      "ood_abstention_rate": 0.6492778119237861
+    }
+  },
+  "hybrid_m3_tau0.95": {
+    "params": {
+      "m": 3,
+      "tau_conf": 0.95
+    },
+    "clean": {
+      "selective_accuracy": 98.51548075675964,
+      "coverage": 0.7073000073432922,
+      "avg_depth": 2.974100112915039,
+      "avg_depth_predicted": 3.225646734237671,
+      "abstention_rate": 0.29269999265670776,
+      "total_samples": 10000,
+      "predicted_count": 7073,
+      "abstained_count": 2927
+    },
+    "c10c_sev5": {
+      "selective_accuracy": 74.5230410444109,
+      "coverage": 0.3578473678544948,
+      "avg_depth": 3.0887579039523474,
+      "abstention_rate": 0.642152632537641
+    },
+    "ood": {
+      "auroc": 71.71833435771359,
+      "id_abstention_rate": 0.2927,
+      "ood_abstention_rate": 0.7270666871542717
+    }
+  },
+  "hybrid_m3_tau0.99": {
+    "params": {
+      "m": 3,
+      "tau_conf": 0.99
+    },
+    "clean": {
+      "selective_accuracy": 99.0632712841034,
+      "coverage": 0.5658000111579895,
+      "avg_depth": 2.974100112915039,
+      "avg_depth_predicted": 3.416754961013794,
+      "abstention_rate": 0.4341999888420105,
+      "total_samples": 10000,
+      "predicted_count": 5658,
+      "abstained_count": 4342
+    },
+    "c10c_sev5": {
+      "selective_accuracy": 80.65505231681622,
+      "coverage": 0.2521473712434894,
+      "avg_depth": 3.0887579039523474,
+      "abstention_rate": 0.7478526281683069
+    },
+    "ood": {
+      "auroc": 71.4599446834665,
+      "id_abstention_rate": 0.4342,
+      "ood_abstention_rate": 0.8633988936693301
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "probe_accuracies": {
+    "probe1": 38.83,
+    "probe2": 59.55,
+    "probe3": 86.67,
+    "probe4": 95.01
+  },
+  "final_classifier_accuracy": 95.15,
+  "monotonic": true
+}

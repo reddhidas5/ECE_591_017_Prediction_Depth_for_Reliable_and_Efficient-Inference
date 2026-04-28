@@ -1,0 +1,29 @@
+# Data
+data/
+
+# Checkpoints
+checkpoints/*.pth
+
+# Results (keep structure, ignore generated files)
+results/*.png
+results/*.csv
+results/*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+*.egg-info/
+
+# Environment
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,166 @@
+{
+  "clean_accuracy": 95.15,
+  "clean_mean_pd": 1.186,
+  "aurc_by_condition": {
+    "Clean": {
+      "Stability m=2": 9.3015,
+      "Stability m=3": 0.7889,
+      "MSP": 0.3424,
+      "Entropy": 0.3554,
+      "Margin": 0.2616,
+      "Conf. early exit": 0.4068
+    },
+    "C10-C sev=3": {
+      "Stability m=2": 32.5005,
+      "Stability m=3": 7.2473,
+      "MSP": 5.8099,
+      "Entropy": 5.9465,
+      "Margin": 4.7458,
+      "Conf. early exit": 5.9432
+    },
+    "C10-C sev=5": {
+      "Stability m=2": 47.5787,
+      "Stability m=3": 17.495,
+      "MSP": 18.2126,
+      "Entropy": 18.5365,
+      "Margin": 15.1659,
+      "Conf. early exit": 17.1745
+    }
+  },
+  "ood_detection": {
+    "MSP": {
+      "AUROC": 91.67,
+      "FPR@95TPR": 52.07
+    },
+    "Entropy": {
+      "AUROC": 92.2,
+      "FPR@95TPR": 48.19
+    },
+    "Margin": {
+      "AUROC": 91.26,
+      "FPR@95TPR": 55.27
+    },
+    "Stability (PD)": {
+      "AUROC": 82.05,
+      "FPR@95TPR": 97.04
+    },
+    "Flips": {
+      "AUROC": 76.8,
+      "FPR@95TPR": 89.35
+    },
+    "Combined (MSP\u00d7PD)": {
+      "AUROC": 88.95,
+      "FPR@95TPR": 47.25
+    }
+  },
+  "summary_table": {
+    "Full model": {
+      "selective_accuracy": 95.15,
+      "coverage": 1.0,
+      "avg_depth": 4.0,
+      "aurc": "\u2014"
+    },
+    "Stability m=2": {
+      "selective_accuracy": 97.17,
+      "coverage": 0.3606,
+      "avg_depth": 2.2396,
+      "aurc": 9.3015
+    },
+    "Stability m=3": {
+      "selective_accuracy": 98.05,
+      "coverage": 0.7988,
+      "avg_depth": 2.9985,
+      "aurc": 0.7889
+    },
+    "MSP": {
+      "selective_accuracy": 97.03,
+      "coverage": 0.9544,
+      "avg_depth": 4.0,
+      "aurc": 0.3424
+    },
+    "Conf. early exit": {
+      "selective_accuracy": 95.87,
+      "coverage": 0.9716,
+      "avg_depth": 2.3594,
+      "aurc": 0.4068
+    }
+  },
+  "corruption_analysis_sev5": {
+    "brightness": {
+      "accuracy": 91.43,
+      "mean_pd": 1.4452
+    },
+    "contrast": {
+      "accuracy": 34.98,
+      "mean_pd": 2.3191
+    },
+    "defocus_blur": {
+      "accuracy": 54.88,
+      "mean_pd": 2.2324
+    },
+    "elastic_transform": {
+      "accuracy": 76.34,
+      "mean_pd": 1.7379
+    },
+    "fog": {
+      "accuracy": 72.72,
+      "mean_pd": 1.9828
+    },
+    "frost": {
+      "accuracy": 66.9,
+      "mean_pd": 1.989
+    },
+    "gaussian_blur": {
+      "accuracy": 38.9,
+      "mean_pd": 2.3027
+    },
+    "gaussian_noise": {
+      "accuracy": 24.84,
+      "mean_pd": 1.4646
+    },
+    "glass_blur": {
+      "accuracy": 51.28,
+      "mean_pd": 1.9026
+    },
+    "impulse_noise": {
+      "accuracy": 17.3,
+      "mean_pd": 2.6372
+    },
+    "jpeg_compression": {
+      "accuracy": 73.21,
+      "mean_pd": 1.752
+    },
+    "motion_blur": {
+      "accuracy": 66.97,
+      "mean_pd": 2.0082
+    },
+    "pixelate": {
+      "accuracy": 45.59,
+      "mean_pd": 1.7541
+    },
+    "saturate": {
+      "accuracy": 88.98,
+      "mean_pd": 1.4346
+    },
+    "shot_noise": {
+      "accuracy": 30.71,
+      "mean_pd": 1.6665
+    },
+    "snow": {
+      "accuracy": 77.15,
+      "mean_pd": 1.8237
+    },
+    "spatter": {
+      "accuracy": 76.45,
+      "mean_pd": 1.8504
+    },
+    "speckle_noise": {
+      "accuracy": 36.41,
+      "mean_pd": 1.8855
+    },
+    "zoom_blur": {
+      "accuracy": 62.78,
+      "mean_pd": 2.0964
+    }
+  }
+}

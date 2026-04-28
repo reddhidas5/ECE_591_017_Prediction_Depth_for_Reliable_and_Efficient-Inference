@@ -1,0 +1,64 @@
+# ============================================================
+# Prediction Depth Project — Phase 5 Configuration
+# ============================================================
+
+seed: 42
+
+# --- Data ---
+data:
+  dataset: "cifar10"
+  data_dir: "./data"
+  val_split: 5000
+  batch_size: 256
+  num_workers: 0
+  pin_memory: false
+  mean: [0.4914, 0.4822, 0.4465]
+  std:  [0.2470, 0.2435, 0.2616]
+
+# --- Model ---
+model:
+  arch: "resnet18_cifar"
+  num_classes: 10
+
+# --- Checkpoints ---
+checkpoint:
+  backbone_path: "./checkpoints/best_model.pth"
+  probe_path: "./checkpoints/probe_heads.pth"
+
+# --- Phase 5: Final evaluation ---
+phase5:
+  # Stability window sizes
+  m_values: [2, 3]
+
+  # Operating point for side-by-side comparisons
+  tau: 0.8
+
+  # Confidence thresholds for risk-coverage sweeps
+  tau_sweep: [0.0, 0.3, 0.5, 0.6, 0.7, 0.75, 0.8, 0.85, 0.9, 0.95, 0.99]
+
+  # CIFAR-10-C corruptions (all 19)
+  all_corruptions:
+    - "brightness"
+    - "contrast"
+    - "defocus_blur"
+    - "elastic_transform"
+    - "fog"
+    - "frost"
+    - "gaussian_blur"
+    - "gaussian_noise"
+    - "glass_blur"
+    - "impulse_noise"
+    - "jpeg_compression"
+    - "motion_blur"
+    - "pixelate"
+    - "saturate"
+    - "shot_noise"
+    - "snow"
+    - "spatter"
+    - "speckle_noise"
+    - "zoom_blur"
+  severities: [1, 2, 3, 4, 5]
+
+# --- Logging ---
+logging:
+  log_dir: "./results"

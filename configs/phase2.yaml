@@ -1,0 +1,35 @@
+# ============================================================
+# Prediction Depth Project — Phase 2 Configuration (4 probes)
+# ============================================================
+
+seed: 42
+
+data:
+  dataset: "cifar10"
+  data_dir: "./data"
+  val_split: 5000
+  batch_size: 128
+  num_workers: 0
+  pin_memory: false
+  mean: [0.4914, 0.4822, 0.4465]
+  std:  [0.2470, 0.2435, 0.2616]
+
+model:
+  arch: "resnet18_cifar"
+  num_classes: 10
+
+probes:
+  feature_dims: [64, 128, 256, 512]
+  num_probes: 4
+  epochs: 20
+  optimizer: "adam"
+  lr: 0.001
+  weight_decay: 0.0
+
+checkpoint:
+  backbone_path: "./checkpoints/best_model.pth"
+  probe_save_dir: "./checkpoints"
+  probe_filename: "probe_heads.pth"
+
+logging:
+  log_dir: "./results"

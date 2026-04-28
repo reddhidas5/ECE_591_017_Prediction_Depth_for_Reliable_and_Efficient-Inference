@@ -1,0 +1,822 @@
+{
+  "aurc_clean": {
+    "Stability m=2": 9.314,
+    "Stability m=3": 0.7938,
+    "MSP baseline": 0.3428,
+    "Entropy baseline": 0.3248,
+    "Margin baseline": 0.2615,
+    "Conf early exit": 0.3378
+  },
+  "risk_coverage_clean": {
+    "Stability m=2": [
+      {
+        "coverage": 0.9995,
+        "selective_accuracy": 71.9,
+        "selective_risk": 28.1,
+        "abstention_rate": 0.0005,
+        "avg_exit_depth": 1.5595,
+        "n_total": 10000,
+        "n_predicted": 9995,
+        "n_abstained": 5
+      },
+      {
+        "coverage": 0.6754,
+        "selective_accuracy": 87.22,
+        "selective_risk": 12.78,
+        "abstention_rate": 0.3246,
+        "avg_exit_depth": 1.7769,
+        "n_total": 10000,
+        "n_predicted": 6754,
+        "n_abstained": 3246,
+        "threshold": 0.5
+      },
+      {
+        "coverage": 0.5566,
+        "selective_accuracy": 91.65,
+        "selective_risk": 8.35,
+        "abstention_rate": 0.4434,
+        "avg_exit_depth": 1.9041,
+        "n_total": 10000,
+        "n_predicted": 5566,
+        "n_abstained": 4434,
+        "threshold": 0.6
+      },
+      {
+        "coverage": 0.458,
+        "selective_accuracy": 94.61,
+        "selective_risk": 5.39,
+        "abstention_rate": 0.542,
+        "avg_exit_depth": 2.0513,
+        "n_total": 10000,
+        "n_predicted": 4580,
+        "n_abstained": 5420,
+        "threshold": 0.7
+      },
+      {
+        "coverage": 0.3606,
+        "selective_accuracy": 97.17,
+        "selective_risk": 2.83,
+        "abstention_rate": 0.6394,
+        "avg_exit_depth": 2.2396,
+        "n_total": 10000,
+        "n_predicted": 3606,
+        "n_abstained": 6394,
+        "threshold": 0.8
+      },
+      {
+        "coverage": 0.2706,
+        "selective_accuracy": 98.37,
+        "selective_risk": 1.63,
+        "abstention_rate": 0.7294,
+        "avg_exit_depth": 2.4653,
+        "n_total": 10000,
+        "n_predicted": 2706,
+        "n_abstained": 7294,
+        "threshold": 0.9
+      },
+      {
+        "coverage": 0.214,
+        "selective_accuracy": 98.83,
+        "selective_risk": 1.17,
+        "abstention_rate": 0.786,
+        "avg_exit_depth": 2.6107,
+        "n_total": 10000,
+        "n_predicted": 2140,
+        "n_abstained": 7860,
+        "threshold": 0.95
+      },
+      {
+        "coverage": 0.1407,
+        "selective_accuracy": 99.08,
+        "selective_risk": 0.92,
+        "abstention_rate": 0.8593,
+        "avg_exit_depth": 2.8884,
+        "n_total": 10000,
+        "n_predicted": 1407,
+        "n_abstained": 8593,
+        "threshold": 0.99
+      }
+    ],
+    "Stability m=3": [
+      {
+        "coverage": 0.9224,
+        "selective_accuracy": 92.88,
+        "selective_risk": 7.12,
+        "abstention_rate": 0.0776,
+        "avg_exit_depth": 2.8878,
+        "n_total": 10000,
+        "n_predicted": 9224,
+        "n_abstained": 776
+      },
+      {
+        "coverage": 0.8881,
+        "selective_accuracy": 95.23,
+        "selective_risk": 4.77,
+        "abstention_rate": 0.1119,
+        "avg_exit_depth": 2.9199,
+        "n_total": 10000,
+        "n_predicted": 8881,
+        "n_abstained": 1119,
+        "threshold": 0.5
+      },
+      {
+        "coverage": 0.8648,
+        "selective_accuracy": 96.4,
+        "selective_risk": 3.6,
+        "abstention_rate": 0.1352,
+        "avg_exit_depth": 2.9396,
+        "n_total": 10000,
+        "n_predicted": 8648,
+        "n_abstained": 1352,
+        "threshold": 0.6
+      },
+      {
+        "coverage": 0.8376,
+        "selective_accuracy": 97.31,
+        "selective_risk": 2.69,
+        "abstention_rate": 0.1624,
+        "avg_exit_depth": 2.9622,
+        "n_total": 10000,
+        "n_predicted": 8376,
+        "n_abstained": 1624,
+        "threshold": 0.7
+      },
+      {
+        "coverage": 0.7988,
+        "selective_accuracy": 98.05,
+        "selective_risk": 1.95,
+        "abstention_rate": 0.2012,
+        "avg_exit_depth": 2.9985,
+        "n_total": 10000,
+        "n_predicted": 7988,
+        "n_abstained": 2012,
+        "threshold": 0.8
+      },
+      {
+        "coverage": 0.7303,
+        "selective_accuracy": 98.69,
+        "selective_risk": 1.31,
+        "abstention_rate": 0.2697,
+        "avg_exit_depth": 3.0768,
+        "n_total": 10000,
+        "n_predicted": 7303,
+        "n_abstained": 2697,
+        "threshold": 0.9
+      },
+      {
+        "coverage": 0.6618,
+        "selective_accuracy": 98.9,
+        "selective_risk": 1.1,
+        "abstention_rate": 0.3382,
+        "avg_exit_depth": 3.1724,
+        "n_total": 10000,
+        "n_predicted": 6618,
+        "n_abstained": 3382,
+        "threshold": 0.95
+      },
+      {
+        "coverage": 0.5341,
+        "selective_accuracy": 99.18,
+        "selective_risk": 0.82,
+        "abstention_rate": 0.4659,
+        "avg_exit_depth": 3.3821,
+        "n_total": 10000,
+        "n_predicted": 5341,
+        "n_abstained": 4659,
+        "threshold": 0.99
+      }
+    ],
+    "MSP baseline": [
+      {
+        "coverage": 0.9915,
+        "selective_accuracy": 95.56,
+        "selective_risk": 4.44,
+        "abstention_rate": 0.0085,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9915,
+        "n_abstained": 85,
+        "threshold": 0.5
+      },
+      {
+        "coverage": 0.9808,
+        "selective_accuracy": 96.11,
+        "selective_risk": 3.89,
+        "abstention_rate": 0.0192,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9808,
+        "n_abstained": 192,
+        "threshold": 0.6
+      },
+      {
+        "coverage": 0.9682,
+        "selective_accuracy": 96.56,
+        "selective_risk": 3.44,
+        "abstention_rate": 0.0318,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9682,
+        "n_abstained": 318,
+        "threshold": 0.7
+      },
+      {
+        "coverage": 0.9544,
+        "selective_accuracy": 97.03,
+        "selective_risk": 2.97,
+        "abstention_rate": 0.0456,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9544,
+        "n_abstained": 456,
+        "threshold": 0.8
+      },
+      {
+        "coverage": 0.9341,
+        "selective_accuracy": 97.74,
+        "selective_risk": 2.26,
+        "abstention_rate": 0.0659,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9341,
+        "n_abstained": 659,
+        "threshold": 0.9
+      },
+      {
+        "coverage": 0.9125,
+        "selective_accuracy": 98.35,
+        "selective_risk": 1.65,
+        "abstention_rate": 0.0875,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9125,
+        "n_abstained": 875,
+        "threshold": 0.95
+      },
+      {
+        "coverage": 0.8534,
+        "selective_accuracy": 99.18,
+        "selective_risk": 0.82,
+        "abstention_rate": 0.1466,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 8534,
+        "n_abstained": 1466,
+        "threshold": 0.99
+      },
+      {
+        "coverage": 1.0,
+        "selective_accuracy": 95.15,
+        "selective_risk": 4.85,
+        "abstention_rate": 0.0,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 10000,
+        "n_abstained": 0
+      }
+    ],
+    "Entropy baseline": [
+      {
+        "coverage": 0.8726,
+        "selective_accuracy": 98.99,
+        "selective_risk": 1.01,
+        "abstention_rate": 0.1274,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 8726,
+        "n_abstained": 1274,
+        "threshold": 0.1
+      },
+      {
+        "coverage": 0.9026,
+        "selective_accuracy": 98.55,
+        "selective_risk": 1.45,
+        "abstention_rate": 0.0974,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9026,
+        "n_abstained": 974,
+        "threshold": 0.2
+      },
+      {
+        "coverage": 0.9211,
+        "selective_accuracy": 98.12,
+        "selective_risk": 1.88,
+        "abstention_rate": 0.0789,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9211,
+        "n_abstained": 789,
+        "threshold": 0.3
+      },
+      {
+        "coverage": 0.9446,
+        "selective_accuracy": 97.35,
+        "selective_risk": 2.65,
+        "abstention_rate": 0.0554,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9446,
+        "n_abstained": 554,
+        "threshold": 0.5
+      },
+      {
+        "coverage": 0.9613,
+        "selective_accuracy": 96.73,
+        "selective_risk": 3.27,
+        "abstention_rate": 0.0387,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9613,
+        "n_abstained": 387,
+        "threshold": 0.7
+      },
+      {
+        "coverage": 0.9851,
+        "selective_accuracy": 95.89,
+        "selective_risk": 4.11,
+        "abstention_rate": 0.0149,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9851,
+        "n_abstained": 149,
+        "threshold": 1.0
+      },
+      {
+        "coverage": 0.9981,
+        "selective_accuracy": 95.26,
+        "selective_risk": 4.74,
+        "abstention_rate": 0.0019,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9981,
+        "n_abstained": 19,
+        "threshold": 1.5
+      },
+      {
+        "coverage": 1.0,
+        "selective_accuracy": 95.15,
+        "selective_risk": 4.85,
+        "abstention_rate": 0.0,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 10000,
+        "n_abstained": 0,
+        "threshold": 2.5
+      }
+    ],
+    "Margin baseline": [
+      {
+        "coverage": 1.0,
+        "selective_accuracy": 95.15,
+        "selective_risk": 4.85,
+        "abstention_rate": 0.0,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 10000,
+        "n_abstained": 0,
+        "threshold": 0.0
+      },
+      {
+        "coverage": 0.9929,
+        "selective_accuracy": 95.44,
+        "selective_risk": 4.56,
+        "abstention_rate": 0.0071,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9929,
+        "n_abstained": 71,
+        "threshold": 0.1
+      },
+      {
+        "coverage": 0.9857,
+        "selective_accuracy": 95.78,
+        "selective_risk": 4.22,
+        "abstention_rate": 0.0143,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9857,
+        "n_abstained": 143,
+        "threshold": 0.2
+      },
+      {
+        "coverage": 0.9796,
+        "selective_accuracy": 96.1,
+        "selective_risk": 3.9,
+        "abstention_rate": 0.0204,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9796,
+        "n_abstained": 204,
+        "threshold": 0.3
+      },
+      {
+        "coverage": 0.9737,
+        "selective_accuracy": 96.38,
+        "selective_risk": 3.62,
+        "abstention_rate": 0.0263,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9737,
+        "n_abstained": 263,
+        "threshold": 0.4
+      },
+      {
+        "coverage": 0.967,
+        "selective_accuracy": 96.63,
+        "selective_risk": 3.37,
+        "abstention_rate": 0.033,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9670,
+        "n_abstained": 330,
+        "threshold": 0.5
+      },
+      {
+        "coverage": 0.958,
+        "selective_accuracy": 96.95,
+        "selective_risk": 3.05,
+        "abstention_rate": 0.042,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9580,
+        "n_abstained": 420,
+        "threshold": 0.6
+      },
+      {
+        "coverage": 0.9497,
+        "selective_accuracy": 97.25,
+        "selective_risk": 2.75,
+        "abstention_rate": 0.0503,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9497,
+        "n_abstained": 503,
+        "threshold": 0.7
+      },
+      {
+        "coverage": 0.9387,
+        "selective_accuracy": 97.59,
+        "selective_risk": 2.41,
+        "abstention_rate": 0.0613,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9387,
+        "n_abstained": 613,
+        "threshold": 0.8
+      },
+      {
+        "coverage": 0.9172,
+        "selective_accuracy": 98.24,
+        "selective_risk": 1.76,
+        "abstention_rate": 0.0828,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9172,
+        "n_abstained": 828,
+        "threshold": 0.9
+      }
+    ],
+    "Conf early exit": [
+      {
+        "coverage": 0.9981,
+        "selective_accuracy": 87.08,
+        "selective_risk": 12.92,
+        "abstention_rate": 0.0019,
+        "avg_exit_depth": 1.7202,
+        "n_total": 10000,
+        "n_predicted": 9981,
+        "n_abstained": 19,
+        "threshold": 0.5
+      },
+      {
+        "coverage": 0.9928,
+        "selective_accuracy": 91.63,
+        "selective_risk": 8.37,
+        "abstention_rate": 0.0072,
+        "avg_exit_depth": 1.9791,
+        "n_total": 10000,
+        "n_predicted": 9928,
+        "n_abstained": 72,
+        "threshold": 0.6
+      },
+      {
+        "coverage": 0.9821,
+        "selective_accuracy": 94.2,
+        "selective_risk": 5.8,
+        "abstention_rate": 0.0179,
+        "avg_exit_depth": 2.1706,
+        "n_total": 10000,
+        "n_predicted": 9821,
+        "n_abstained": 179,
+        "threshold": 0.7
+      },
+      {
+        "coverage": 0.9716,
+        "selective_accuracy": 95.87,
+        "selective_risk": 4.13,
+        "abstention_rate": 0.0284,
+        "avg_exit_depth": 2.3594,
+        "n_total": 10000,
+        "n_predicted": 9716,
+        "n_abstained": 284,
+        "threshold": 0.8
+      },
+      {
+        "coverage": 0.9567,
+        "selective_accuracy": 96.91,
+        "selective_risk": 3.09,
+        "abstention_rate": 0.0433,
+        "avg_exit_depth": 2.5637,
+        "n_total": 10000,
+        "n_predicted": 9567,
+        "n_abstained": 433,
+        "threshold": 0.9
+      },
+      {
+        "coverage": 0.9439,
+        "selective_accuracy": 97.45,
+        "selective_risk": 2.55,
+        "abstention_rate": 0.0561,
+        "avg_exit_depth": 2.7105,
+        "n_total": 10000,
+        "n_predicted": 9439,
+        "n_abstained": 561,
+        "threshold": 0.95
+      },
+      {
+        "coverage": 0.914,
+        "selective_accuracy": 98.3,
+        "selective_risk": 1.7,
+        "abstention_rate": 0.086,
+        "avg_exit_depth": 2.9162,
+        "n_total": 10000,
+        "n_predicted": 9140,
+        "n_abstained": 860,
+        "threshold": 0.99
+      }
+    ]
+  },
+  "shift_comparison": {
+    "CIFAR-10\n(clean)": {
+      "Stability m=2": {
+        "coverage": 0.3606,
+        "selective_accuracy": 97.17,
+        "selective_risk": 2.83,
+        "abstention_rate": 0.6394,
+        "avg_exit_depth": 2.2396,
+        "n_total": 10000,
+        "n_predicted": 3606,
+        "n_abstained": 6394
+      },
+      "Stability m=3": {
+        "coverage": 0.7988,
+        "selective_accuracy": 98.05,
+        "selective_risk": 1.95,
+        "abstention_rate": 0.2012,
+        "avg_exit_depth": 2.9985,
+        "n_total": 10000,
+        "n_predicted": 7988,
+        "n_abstained": 2012
+      },
+      "MSP baseline": {
+        "coverage": 0.9544,
+        "selective_accuracy": 97.03,
+        "selective_risk": 2.97,
+        "abstention_rate": 0.0456,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9544,
+        "n_abstained": 456
+      },
+      "Entropy baseline": {
+        "coverage": 0.9446,
+        "selective_accuracy": 97.35,
+        "selective_risk": 2.65,
+        "abstention_rate": 0.0554,
+        "avg_exit_depth": 4.0,
+        "n_total": 10000,
+        "n_predicted": 9446,
+        "n_abstained": 554
+      },
+      "Conf early exit": {
+        "coverage": 0.9716,
+        "selective_accuracy": 95.87,
+        "selective_risk": 4.13,
+        "abstention_rate": 0.0284,
+        "avg_exit_depth": 2.3594,
+        "n_total": 10000,
+        "n_predicted": 9716,
+        "n_abstained": 284
+      }
+    },
+    "CIFAR-10-C\n(sev=1)": {
+      "Stability m=2": {
+        "coverage": 0.3482,
+        "selective_accuracy": 90.97,
+        "selective_risk": 9.03,
+        "abstention_rate": 0.6518,
+        "avg_exit_depth": 2.2495,
+        "n_total": 50000,
+        "n_predicted": 17409,
+        "n_abstained": 32591
+      },
+      "Stability m=3": {
+        "coverage": 0.7193,
+        "selective_accuracy": 96.27,
+        "selective_risk": 3.73,
+        "abstention_rate": 0.2807,
+        "avg_exit_depth": 3.1471,
+        "n_total": 50000,
+        "n_predicted": 35965,
+        "n_abstained": 14035
+      },
+      "MSP baseline": {
+        "coverage": 0.9233,
+        "selective_accuracy": 94.74,
+        "selective_risk": 5.26,
+        "abstention_rate": 0.0767,
+        "avg_exit_depth": 4.0,
+        "n_total": 50000,
+        "n_predicted": 46167,
+        "n_abstained": 3833
+      },
+      "Entropy baseline": {
+        "coverage": 0.9035,
+        "selective_accuracy": 95.5,
+        "selective_risk": 4.5,
+        "abstention_rate": 0.0965,
+        "avg_exit_depth": 4.0,
+        "n_total": 50000,
+        "n_predicted": 45173,
+        "n_abstained": 4827
+      },
+      "Conf early exit": {
+        "coverage": 0.9553,
+        "selective_accuracy": 91.4,
+        "selective_risk": 8.6,
+        "abstention_rate": 0.0447,
+        "avg_exit_depth": 2.4397,
+        "n_total": 50000,
+        "n_predicted": 47767,
+        "n_abstained": 2233
+      }
+    },
+    "CIFAR-10-C\n(sev=3)": {
+      "Stability m=2": {
+        "coverage": 0.3413,
+        "selective_accuracy": 65.58,
+        "selective_risk": 34.42,
+        "abstention_rate": 0.6587,
+        "avg_exit_depth": 2.0667,
+        "n_total": 50000,
+        "n_predicted": 17067,
+        "n_abstained": 32933
+      },
+      "Stability m=3": {
+        "coverage": 0.5653,
+        "selective_accuracy": 87.04,
+        "selective_risk": 12.96,
+        "abstention_rate": 0.4347,
+        "avg_exit_depth": 3.2907,
+        "n_total": 50000,
+        "n_predicted": 28264,
+        "n_abstained": 21736
+      },
+      "MSP baseline": {
+        "coverage": 0.8435,
+        "selective_accuracy": 84.27,
+        "selective_risk": 15.73,
+        "abstention_rate": 0.1565,
+        "avg_exit_depth": 4.0,
+        "n_total": 50000,
+        "n_predicted": 42177,
+        "n_abstained": 7823
+      },
+      "Entropy baseline": {
+        "coverage": 0.8016,
+        "selective_accuracy": 86.24,
+        "selective_risk": 13.76,
+        "abstention_rate": 0.1984,
+        "avg_exit_depth": 4.0,
+        "n_total": 50000,
+        "n_predicted": 40078,
+        "n_abstained": 9922
+      },
+      "Conf early exit": {
+        "coverage": 0.9247,
+        "selective_accuracy": 76.66,
+        "selective_risk": 23.34,
+        "abstention_rate": 0.0753,
+        "avg_exit_depth": 2.4147,
+        "n_total": 50000,
+        "n_predicted": 46237,
+        "n_abstained": 3763
+      }
+    },
+    "CIFAR-10-C\n(sev=5)": {
+      "Stability m=2": {
+        "coverage": 0.3061,
+        "selective_accuracy": 42.8,
+        "selective_risk": 57.2,
+        "abstention_rate": 0.6939,
+        "avg_exit_depth": 1.9495,
+        "n_total": 50000,
+        "n_predicted": 15303,
+        "n_abstained": 34697
+      },
+      "Stability m=3": {
+        "coverage": 0.3677,
+        "selective_accuracy": 59.39,
+        "selective_risk": 40.61,
+        "abstention_rate": 0.6323,
+        "avg_exit_depth": 3.2001,
+        "n_total": 50000,
+        "n_predicted": 18383,
+        "n_abstained": 31617
+      },
+      "MSP baseline": {
+        "coverage": 0.6479,
+        "selective_accuracy": 63.35,
+        "selective_risk": 36.65,
+        "abstention_rate": 0.3521,
+        "avg_exit_depth": 4.0,
+        "n_total": 50000,
+        "n_predicted": 32395,
+        "n_abstained": 17605
+      },
+      "Entropy baseline": {
+        "coverage": 0.567,
+        "selective_accuracy": 67.08,
+        "selective_risk": 32.92,
+        "abstention_rate": 0.433,
+        "avg_exit_depth": 4.0,
+        "n_total": 50000,
+        "n_predicted": 28352,
+        "n_abstained": 21648
+      },
+      "Conf early exit": {
+        "coverage": 0.8147,
+        "selective_accuracy": 52.68,
+        "selective_risk": 47.32,
+        "abstention_rate": 0.1853,
+        "avg_exit_depth": 2.3596,
+        "n_total": 50000,
+        "n_predicted": 40733,
+        "n_abstained": 9267
+      }
+    },
+    "SVHN\n(OOD)": {
+      "Stability m=2": {
+        "coverage": 0.2509,
+        "selective_accuracy": 8.01,
+        "selective_risk": 91.99,
+        "abstention_rate": 0.7491,
+        "avg_exit_depth": 3.0024,
+        "n_total": 26032,
+        "n_predicted": 6532,
+        "n_abstained": 19500
+      },
+      "Stability m=3": {
+        "coverage": 0.2349,
+        "selective_accuracy": 9.84,
+        "selective_risk": 90.16,
+        "abstention_rate": 0.7651,
+        "avg_exit_depth": 3.7617,
+        "n_total": 26032,
+        "n_predicted": 6115,
+        "n_abstained": 19917
+      },
+      "MSP baseline": {
+        "coverage": 0.5583,
+        "selective_accuracy": 8.93,
+        "selective_risk": 91.07,
+        "abstention_rate": 0.4417,
+        "avg_exit_depth": 4.0,
+        "n_total": 26032,
+        "n_predicted": 14534,
+        "n_abstained": 11498
+      },
+      "Entropy baseline": {
+        "coverage": 0.4498,
+        "selective_accuracy": 8.71,
+        "selective_risk": 91.29,
+        "abstention_rate": 0.5502,
+        "avg_exit_depth": 4.0,
+        "n_total": 26032,
+        "n_predicted": 11709,
+        "n_abstained": 14323
+      },
+      "Conf early exit": {
+        "coverage": 0.7187,
+        "selective_accuracy": 9.51,
+        "selective_risk": 90.49,
+        "abstention_rate": 0.2813,
+        "avg_exit_depth": 2.9246,
+        "n_total": 26032,
+        "n_predicted": 18708,
+        "n_abstained": 7324
+      }
+    }
+  }
+}

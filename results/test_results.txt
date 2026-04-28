@@ -1,0 +1,19 @@
+Overall Test Accuracy: 95.15%
+Checkpoint epoch: 193
+
+              precision    recall  f1-score   support
+
+    airplane     0.9488    0.9640    0.9563      1000
+  automobile     0.9721    0.9770    0.9746      1000
+        bird     0.9471    0.9310    0.9390      1000
+         cat     0.9056    0.8730    0.8890      1000
+        deer     0.9535    0.9640    0.9587      1000
+         dog     0.9030    0.9220    0.9124      1000
+        frog     0.9691    0.9730    0.9711      1000
+       horse     0.9759    0.9720    0.9739      1000
+        ship     0.9701    0.9750    0.9726      1000
+       truck     0.9688    0.9640    0.9664      1000
+
+    accuracy                         0.9515     10000
+   macro avg     0.9514    0.9515    0.9514     10000
+weighted avg     0.9514    0.9515    0.9514     10000

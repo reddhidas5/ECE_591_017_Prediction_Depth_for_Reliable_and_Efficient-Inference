@@ -1,0 +1,40 @@
+# ============================================================
+# Prediction Depth Project — Phase 4 Configuration (4 probes)
+# ============================================================
+
+seed: 42
+
+data:
+  dataset: "cifar10"
+  data_dir: "./data"
+  val_split: 5000
+  batch_size: 256
+  num_workers: 0
+  pin_memory: false
+  mean: [0.4914, 0.4822, 0.4465]
+  std:  [0.2470, 0.2435, 0.2616]
+
+model:
+  arch: "resnet18_cifar"
+  num_classes: 10
+
+checkpoint:
+  backbone_path: "./checkpoints/best_model.pth"
+  probe_path: "./checkpoints/probe_heads.pth"
+
+policy:
+  m_values: [2, 3]
+  tau_values: [0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+  baseline_tau_values: [0.5, 0.6, 0.7, 0.8, 0.9, 0.95, 0.99]
+
+phase4:
+  corruptions:
+    - "gaussian_noise"
+    - "defocus_blur"
+    - "contrast"
+    - "fog"
+    - "frost"
+  severities: [1, 3, 5]
+
+logging:
+  log_dir: "./results"
