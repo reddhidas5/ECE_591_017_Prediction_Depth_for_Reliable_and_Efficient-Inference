@@ -8,7 +8,7 @@
 
 ## Overview
 
-Standard deep networks process every input through the full network regardless of difficulty, wasting compute on easy examples and producing overconfident predictions on out-of-distribution (OOD) inputs. This project investigates **Prediction Depth (PD)** — the earliest layer at which a sample's predicted class stabilizes — as a unified signal for early exit and abstention under distribution shift.
+Standard deep networks process every input through the full network regardless of difficulty, wasting compute on easy examples and producing overconfident predictions on out-of-distribution (OOD) inputs. This project investigates **Prediction Depth (PD)** , the earliest layer at which a sample's predicted class stabilizes, as a unified signal for early exit and abstention under distribution shift.
 
 We attach lightweight probe heads to a frozen ResNet-18 trained on CIFAR-10 and evaluate stability-based inference policies against confidence baselines (MSP, entropy, margin) across clean data, 19 corruption types (CIFAR-10-C), and OOD data (SVHN).
 
